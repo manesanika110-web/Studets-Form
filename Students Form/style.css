@@ -1,0 +1,257 @@
+/* ==========================
+   THEME COLORS
+========================== */
+:root{
+    --cream:#F5F0D0;
+    --dark-brown:#5D4037;
+    --white:#FFFFFF;
+}
+
+/* ==========================
+   GLOBAL
+========================== */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial, sans-serif;
+    background:var(--cream);
+    padding:20px;
+    color:var(--dark-brown);
+}
+
+/* ==========================
+   FULL WIDTH FORM
+========================== */
+.contactform{
+    width:100%;
+    min-height:100vh;
+    background:var(--white);
+    padding:30px;
+    border-radius:15px;
+    box-shadow:0 5px 20px rgba(93,64,55,.15);
+}
+
+.contactform h1{
+    text-align:center;
+    margin-bottom:25px;
+    color:var(--dark-brown);
+}
+
+/* ==========================
+   FORM CARDS
+========================== */
+.form-group,
+.form-check,
+.gender-group{
+    background:var(--white);
+    border:1px solid #ddd;
+    border-radius:10px;
+    padding:20px;
+    margin-bottom:15px;
+}
+
+/* ==========================
+   LABELS
+========================== */
+label{
+    display:block;
+    margin-bottom:10px;
+    font-weight:600;
+    color:var(--dark-brown);
+}
+
+/* ==========================
+   INPUTS
+========================== */
+.form-control{
+    width:100%;
+    padding:12px;
+    border:none;
+    border-bottom:2px solid var(--dark-brown);
+    background:var(--cream);
+    color:var(--dark-brown);
+    font-size:15px;
+    border-radius:5px;
+}
+
+.form-control:focus{
+    outline:none;
+    border-bottom:3px solid var(--dark-brown);
+}
+
+/* ==========================
+   TEXTAREA
+========================== */
+textarea.form-control{
+    min-height:120px;
+    resize:vertical;
+}
+
+/* ==========================
+   GENDER
+========================== */
+.gender-group{
+    display:flex;
+    align-items:center;
+    gap:25px;
+}
+
+.radio-option{
+    display:flex;
+    align-items:center;
+    gap:8px;
+}
+
+input[type="radio"],
+input[type="checkbox"]{
+    accent-color:var(--dark-brown);
+}
+
+/* ==========================
+   DROPDOWN
+========================== */
+select{
+    width:100%;
+    padding:12px;
+    background:var(--cream);
+    color:var(--dark-brown);
+    border:none;
+    border-bottom:2px solid var(--dark-brown);
+    border-radius:5px;
+    cursor:pointer;
+}
+
+select:focus{
+    outline:none;
+    border-bottom:3px solid var(--dark-brown);
+}
+
+option{
+    background:var(--cream);
+    color:var(--dark-brown);
+}
+
+/* ==========================
+   ERROR MESSAGE
+========================== */
+.error-msg{
+    background-color: #4E342E; /* Dark Brown */
+    color: white;
+    padding: 10px 15px;
+    border-radius: 5px;
+    font-size: 14px;
+    margin-top: 5px;
+    width: fit-content;
+    display: none; /* Suruvatila ha message khali disnar nahi */
+}
+
+input.error{
+    border: 2px solid #4E342E;
+}
+
+/* ==========================
+   UPLOAD BOX
+========================== */
+.upload-box{
+    border:2px dashed var(--dark-brown);
+    background:var(--cream);
+    padding:20px;
+    text-align:center;
+    border-radius:10px;
+    margin-top:15px;
+}
+
+.upload-btn{
+    background:var(--dark-brown);
+    color:white;
+    border:none;
+    padding:10px 18px;
+    border-radius:6px;
+    cursor:pointer;
+}
+
+.upload-btn:hover{
+    background:#4a3228;
+}
+
+.preview-img{
+    width:150px;
+    height:150px;
+    object-fit:cover;
+    border-radius:10px;
+    margin-top:15px;
+    display:none;
+}
+
+/* ==========================
+   SUBMIT BUTTON
+========================== */
+.btn {
+     background-color: #5c4033;
+    color: white;
+    border: none;
+    padding: 12px 28px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 15px;
+    margin-top: 10px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+     background-color: #4a3228;
+}
+
+
+/* ==========================
+   OUTPUT BOX
+========================== */
+#outputBox{
+    margin-top:20px;
+    background:white;
+    border:2px solid var(--dark-brown);
+    padding:20px;
+    border-radius:10px;
+}
+
+#outputBox h2{
+    color:var(--dark-brown);
+    margin-bottom:15px;
+}
+
+#outputBox p{
+    margin:8px 0;
+}
+
+/* ==========================
+   AUTOFILL FIX
+========================== */
+input:-webkit-autofill,
+textarea:-webkit-autofill,
+select:-webkit-autofill{
+    -webkit-box-shadow:0 0 0 1000px var(--cream) inset !important;
+    -webkit-text-fill-color:var(--dark-brown) !important;
+}
+
+/* ==========================
+   MOBILE
+========================== */
+@media(max-width:768px){
+
+    body{
+        padding:10px;
+    }
+
+    .contactform{
+        padding:20px;
+    }
+
+    .gender-group{
+        flex-direction:column;
+        align-items:flex-start;
+    }
+}

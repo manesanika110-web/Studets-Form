@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Students Register Form</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <div class="contactform">
+      <h1>Students Register Form</h1>
+
+      <form id="studentForm">
+        <div class="form-group">
+          <label for="clientname">Students Full Name</label>
+          <input
+            type="text"
+            class="form-control"
+            id="clientname"
+            placeholder="Enter your name"
+            required
+          />
+        </div>
+
+        <div class="form-check gender-group">
+          <label class="gender-title">Gender</label>
+
+          <label class="radio-option">
+            <input type="radio" name="Gender" value="Male" required />
+            Male
+          </label>
+
+          <label class="radio-option">
+            <input type="radio" name="Gender" value="Female" required />
+            Female
+          </label>
+        </div>
+
+        <div class="form-group">
+          <label>Select Course Year</label>
+
+          <select class="form-control" id="courseYear" required>
+            <option value="">-- Select Year --</option>
+            <option value="First Year">First Year</option>
+            <option value="Second Year">Second Year</option>
+            <option value="Third Year">Third Year</option>
+            <option value="Final Year">Final Year</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label>Select Your Course</label>
+
+          <select class="form-control" id="course" required>
+            <option value="">-- Select Course --</option>
+            <option value="B.E. / B.Tech">B.E. / B.Tech</option>
+            <option value="B.Pharmacy">B.Pharmacy</option>
+            <option value="D.Pharmacy">D.Pharmacy</option>
+            <option value="M.B.A.">M.B.A.</option>
+            <option value="B.Sc. Nursing">B.Sc. Nursing</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="inputAddress">Home Address</label>
+          <input
+            type="text"
+            class="form-control"
+            id="inputAddress"
+            placeholder="Apartment, studio, or floor"
+            required
+          />
+        </div>
+
+        <div class="form-group">
+          <label for="clientphone">Students Mobile No.</label>
+          <input
+            type="text"
+            class="form-control"
+            id="clientphone"
+            placeholder="Enter 10 digit number"
+            maxlength="10"
+            pattern="[0-9]{10}"
+            oninput="this.value = this.value.replace(/[^0-9]/g, '')"
+            required
+          />
+        </div>
+
+        <div class="form-group">
+          <label for="clientemail">Email Address</label>
+
+          <input
+            type="email"
+            class="form-control"
+            id="clientemail"
+            placeholder="Enter email"
+            autocomplete="off"
+            required
+          />
+
+          <span id="emailError" class="error-msg">
+            Please include an '@' and '.com' in the email address.
+          </span>
+        </div>
+
+        <div class="form-group">
+          <label for="enquiry">Enquiry</label>
+
+          <textarea
+            id="enquiry"
+            class="form-control"
+            placeholder="Write your enquiry here"
+            required
+          ></textarea>
+        </div>
+
+        <div class="form-check">
+          <input
+            type="checkbox"
+            class="form-check-input"
+            id="isclient"
+            required
+          />
+
+          <label for="isclient">
+            I confirm that the information provided is correct.
+          </label>
+        </div>
+
+        <div class="upload-box">
+          <input type="file" id="clientImage" accept="image/*" hidden />
+
+          <button
+            type="button"
+            class="upload-btn"
+            onclick="document.getElementById('clientImage').click()"
+          >
+            Upload Image
+          </button>
+
+          <p>or drop a file, paste image or URL</p>
+        </div>
+
+        <img id="preview" class="preview-img" alt="Preview" />
+
+        <button type="submit" class="btn btn-sm">Submit</button>
+      </form>
+    </div>
+
+    <div id="outputBox"></div>
+
+    <script src="Script.js"></script>
+  </body>
+</html>
